@@ -1,0 +1,41 @@
+{
+  "key.category.stashpulse.main": "StashPulse",
+  "key.stashpulse.open_search": "Открыть поиск по сундукам",
+  "key.stashpulse.quick_search": "Быстрый поиск предмета под курсором",
+  "key.stashpulse.clear_pulse": "Сбросить подсветку",
+
+  "stashpulse.screen.search.title": "StashPulse",
+  "stashpulse.screen.search.placeholder": "Поиск предметов в сундуках...",
+  "stashpulse.screen.search.indexed": "Контейнеров: %s",
+  "stashpulse.screen.search.empty_index": "Откройте сундуки, бочки или шалкеры, чтобы запомнить их!",
+  "stashpulse.screen.search.no_matches": "Ничего не найдено поблизости.",
+  "stashpulse.screen.search.clear_pulse": "Сбросить",
+  "stashpulse.screen.search.settings": "Настройки",
+  "stashpulse.screen.search.footer_hint": "Кликните по предмету или нажмите Enter для подсветки",
+
+  "stashpulse.screen.config.title": "Настройки StashPulse",
+  "stashpulse.config.duration": "Длительность: %sс",
+  "stashpulse.config.radius": "Радиус поиска: %sм",
+  "stashpulse.config.radius_unlimited": "Радиус поиска: Без лимита",
+  "stashpulse.config.through_walls": "Сквозь стены: %s",
+  "stashpulse.config.floating_labels": "3D-подписи: %s",
+  "stashpulse.config.hud_banner": "HUD-баннер: %s",
+  "stashpulse.config.particles": "Частицы: %s",
+  "stashpulse.config.sounds": "Звук отклика: %s",
+  "stashpulse.config.clear_on_open": "Снимать при открытии: %s",
+  "stashpulse.config.color": "Цвет пульса: %s",
+  "stashpulse.config.clear_world_index": "Очистить базу мира",
+
+  "stashpulse.color.cyan": "Голубой",
+  "stashpulse.color.emerald": "Изумрудный",
+  "stashpulse.color.amber": "Янтарный",
+  "stashpulse.color.rose": "Розовый",
+  "stashpulse.color.violet": "Фиолетовый",
+
+  "stashpulse.hud.bossbar_single": "%s • ×%s • %sм %s",
+  "stashpulse.hud.bossbar_multi": "%s • ×%s (%s сунд.) • %sм %s",
+
+  "stashpulse.message.found": "StashPulse: Найдено ×%s %s (контейнеров: %s)",
+  "stashpulse.message.not_found": "StashPulse: Предмет «%s» не найден в ближайших сундуках",
+  "stashpulse.message.index_cleared": "StashPulse: База контейнеров для этого мира очищена"
+}

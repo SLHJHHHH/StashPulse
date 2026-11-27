@@ -1,0 +1,41 @@
+{
+  "key.category.stashpulse.main": "StashPulse",
+  "key.stashpulse.open_search": "Open Stash Search",
+  "key.stashpulse.quick_search": "Quick-Search Hovered Item",
+  "key.stashpulse.clear_pulse": "Clear Active Highlights",
+
+  "stashpulse.screen.search.title": "StashPulse",
+  "stashpulse.screen.search.placeholder": "Search items in your chests...",
+  "stashpulse.screen.search.indexed": "%s containers",
+  "stashpulse.screen.search.empty_index": "Open chests, barrels, or shulkers to index them!",
+  "stashpulse.screen.search.no_matches": "No matching items found nearby.",
+  "stashpulse.screen.search.clear_pulse": "Clear Pulse",
+  "stashpulse.screen.search.settings": "Settings",
+  "stashpulse.screen.search.footer_hint": "Click an item or press Enter to pulse containers",
+
+  "stashpulse.screen.config.title": "StashPulse Settings",
+  "stashpulse.config.duration": "Duration: %ss",
+  "stashpulse.config.radius": "Search Radius: %sm",
+  "stashpulse.config.radius_unlimited": "Search Radius: Unlimited",
+  "stashpulse.config.through_walls": "Through Walls: %s",
+  "stashpulse.config.floating_labels": "3D Labels: %s",
+  "stashpulse.config.hud_banner": "HUD Banner: %s",
+  "stashpulse.config.particles": "Sparkle Particles: %s",
+  "stashpulse.config.sounds": "Chime Sound: %s",
+  "stashpulse.config.clear_on_open": "Clear On Open: %s",
+  "stashpulse.config.color": "Pulse Color: %s",
+  "stashpulse.config.clear_world_index": "Wipe World Index",
+
+  "stashpulse.color.cyan": "Cyan",
+  "stashpulse.color.emerald": "Emerald",
+  "stashpulse.color.amber": "Amber",
+  "stashpulse.color.rose": "Rose",
+  "stashpulse.color.violet": "Violet",
+
+  "stashpulse.hud.bossbar_single": "%s • ×%s • %sm %s",
+  "stashpulse.hud.bossbar_multi": "%s • ×%s (%s chests) • %sm %s",
+
+  "stashpulse.message.found": "StashPulse: Found ×%s %s in %s container(s)",
+  "stashpulse.message.not_found": "StashPulse: No '%s' found in nearby indexed containers",
+  "stashpulse.message.index_cleared": "StashPulse: Cleared container index for this world"
+}

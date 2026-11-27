@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "stashpulse",
+  "version": "${version}",
+  "name": "StashPulse",
+  "description": "Client-side container memory & instant item search. Remember chests, barrels, and shulkers you open, then highlight matching containers with a clean pulse.",
+  "authors": [
+    "SLHJHHHH"
+  ],
+  "contact": {
+    "homepage": "https://www.curseforge.com/minecraft/mc-mods/stashpulse",
+    "sources": "https://github.com/SLHJHHHH/StashPulse",
+    "issues": "https://github.com/SLHJHHHH/StashPulse/issues"
+  },
+  "license": "LGPL-3.0-only",
+  "icon": "assets/stashpulse/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      {
+        "value": "io.github.slhjhhhh.stashpulse.StashPulseClient",
+        "adapter": "kotlin"
+      }
+    ],
+    "modmenu": [
+      {
+        "value": "io.github.slhjhhhh.stashpulse.compat.StashPulseModMenu",
+        "adapter": "kotlin"
+      }
+    ]
+  },
+  "mixins": [
+    "stashpulse.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "${mc_range}",
+    "java": ">=25",
+    "fabric-api": "*",
+    "fabric-language-kotlin": ">=${flk_version}"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}
